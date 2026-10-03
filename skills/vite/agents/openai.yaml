@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vite"
+  short_description: "Vite using the official Guide, Config Reference, and Plugins…"
+  default_prompt: "Use $vite to help with my current task: Guidance for Vite using the official Guide, Config Reference, and Plugins pages."

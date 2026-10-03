@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hbuilderx CLI"
+  short_description: "HBuilderX CLI 命令行工具技能。当用户需要通过命令行启动 uni-app 开发环境、查看运行日志、运行自动化测试、…"
+  default_prompt: "使用 $hbuilderx-cli，围绕“HBuilderX CLI 命令行工具技能。当用户需要通过命令行启动 uni-app 开发环境、查看运行日志、运行自动化测试”处理我的当前需求。"

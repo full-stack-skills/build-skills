@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rspack"
+  short_description: "Rspack bundler including configuration, plugins, loaders…"
+  default_prompt: "Use $rspack to help with my current task: Provides comprehensive guidance for Rspack bundler including configuration, plugins, loaders, optimization, and Webpack compatibility."
