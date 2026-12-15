@@ -1,0 +1,4 @@
+interface:
+  display_name: "Webpack"
+  short_description: "Webpack bundler including configuration, loaders, plugins…"
+  default_prompt: "Use $build-webpack to help with my current task: Provides comprehensive guidance for Webpack bundler including configuration, loaders, plugins, code splitting, optimization, and development setup."

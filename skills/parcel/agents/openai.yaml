@@ -1,4 +1,0 @@
-interface:
-  display_name: "Parcel"
-  short_description: "Parcel bundler including zero-configuration setup, asset…"
-  default_prompt: "Use $parcel to help with my current task: Provides comprehensive guidance for Parcel bundler including zero-configuration setup, asset handling, hot module replacement, and production builds."

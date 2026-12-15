@@ -10,11 +10,12 @@
   "repository": "https://github.com/full-stack-skills/build-skills",
   "source": "./",
   "skills": [
-    "./skills/dart-sass",
-    "./skills/parcel",
-    "./skills/rollup",
-    "./skills/rspack",
-    "./skills/vite",
-    "./skills/webpack"
+    "./skills/build-dart-sass",
+    "./skills/build-parcel",
+    "./skills/build-rollup",
+    "./skills/build-rspack",
+    "./skills/build-vite",
+    "./skills/build-webpack",
+    "./skills/build-hbuilderx-cli"
   ]
 }

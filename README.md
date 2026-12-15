@@ -24,7 +24,7 @@ English | [简体中文](./README.zh-CN.md)
 
 **Build Tools Skills** is a curated collection of Agent Skills for AI coding agents, part of the [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) ecosystem maintained by [PartMe.AI](https://github.com/partme-ai).
 
-This package includes **6 skills**. Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
+This package includes **7 skills**. Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
 
 ## 📦 Install
 
@@ -38,16 +38,17 @@ Or install specific skills:
 npx skills add full-stack-skills/build-skills --skill <skill-name>
 ```
 
-## 🎯 Skills (6)
+## 🎯 Skills (7)
 
 | Skill | Description |
 |-------|-------------|
-| `dart-sass` | Provides comprehensive guidance for Dart Sass including Sass syntax, compilation, mixins, functions, and best practic... |
-| `parcel` | Provides comprehensive guidance for Parcel bundler including zero-configuration setup, asset handling, hot module rep... |
-| `rollup` | Provides comprehensive guidance for Rollup bundler including configuration, plugins, code splitting, tree shaking, an... |
-| `rspack` | Provides comprehensive guidance for Rspack bundler including configuration, plugins, loaders, optimization, and Webpa... |
-| `vite` | Guidance for Vite using the official Guide, Config Reference, and Plugins pages. Use when the user needs Vite setup, ... |
-| `webpack` | Provides comprehensive guidance for Webpack bundler including configuration, loaders, plugins, code splitting, optimi... |
+| `build-dart-sass` | Provides comprehensive guidance for Dart Sass including Sass syntax, compilation, mixins, functions, and best practic... |
+| `build-parcel` | Provides comprehensive guidance for Parcel bundler including zero-configuration setup, asset handling, hot module rep... |
+| `build-rollup` | Provides comprehensive guidance for Rollup bundler including configuration, plugins, code splitting, tree shaking, an... |
+| `build-rspack` | Provides comprehensive guidance for Rspack bundler including configuration, plugins, loaders, optimization, and Webpa... |
+| `build-vite` | Guidance for Vite using the official Guide, Config Reference, and Plugins pages. Use when the user needs Vite setup, ... |
+| `build-webpack` | Provides comprehensive guidance for Webpack bundler including configuration, loaders, plugins, code splitting, optimi... |
+| `build-hbuilderx-cli` | Run uni-app, view logs and automate device tests with the HBuilderX CLI. |
 
 ## 🤖 Supported Agents
 

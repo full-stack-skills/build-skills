@@ -1,4 +1,0 @@
-interface:
-  display_name: "Rollup"
-  short_description: "Rollup bundler including configuration, plugins, code…"
-  default_prompt: "Use $rollup to help with my current task: Provides comprehensive guidance for Rollup bundler including configuration, plugins, code splitting, tree shaking, and library bundling."

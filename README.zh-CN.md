@@ -24,7 +24,7 @@
 
 **构建工具技能** 是一组 AI 编码智能体技能，属于 [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) 生态，由 [PartMe.AI](https://github.com/partme-ai) 维护。
 
-本包包含 **6 个技能**。每个技能是一个独立的 `SKILL.md` 文件，AI 智能体按需加载。
+本包包含 **7 个技能**。每个技能是一个独立的 `SKILL.md` 文件，AI 智能体按需加载。
 
 ## 📦 安装
 
@@ -38,16 +38,17 @@ npx skills add full-stack-skills/build-skills
 npx skills add full-stack-skills/build-skills --skill <skill-name>
 ```
 
-## 🎯 技能列表 (6)
+## 🎯 技能列表 (7)
 
 | 技能 | 描述 |
 |------|------|
-| `dart-sass` | Provides comprehensive guidance for Dart Sass including Sass syntax, compilation, mixins, functions, and best practic... |
-| `parcel` | Provides comprehensive guidance for Parcel bundler including zero-configuration setup, asset handling, hot module rep... |
-| `rollup` | Provides comprehensive guidance for Rollup bundler including configuration, plugins, code splitting, tree shaking, an... |
-| `rspack` | Provides comprehensive guidance for Rspack bundler including configuration, plugins, loaders, optimization, and Webpa... |
-| `vite` | Guidance for Vite using the official Guide, Config Reference, and Plugins pages. Use when the user needs Vite setup, ... |
-| `webpack` | Provides comprehensive guidance for Webpack bundler including configuration, loaders, plugins, code splitting, optimi... |
+| `build-dart-sass` | Provides comprehensive guidance for Dart Sass including Sass syntax, compilation, mixins, functions, and best practic... |
+| `build-parcel` | Provides comprehensive guidance for Parcel bundler including zero-configuration setup, asset handling, hot module rep... |
+| `build-rollup` | Provides comprehensive guidance for Rollup bundler including configuration, plugins, code splitting, tree shaking, an... |
+| `build-rspack` | Provides comprehensive guidance for Rspack bundler including configuration, plugins, loaders, optimization, and Webpa... |
+| `build-vite` | Guidance for Vite using the official Guide, Config Reference, and Plugins pages. Use when the user needs Vite setup, ... |
+| `build-webpack` | Provides comprehensive guidance for Webpack bundler including configuration, loaders, plugins, code splitting, optimi... |
+| `build-hbuilderx-cli` | 使用 HBuilderX CLI 启动 uni-app、查看日志和执行自动化测试。 |
 
 ## 🤖 支持的智能体
 

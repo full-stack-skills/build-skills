@@ -1,4 +1,0 @@
-interface:
-  display_name: "Dart Sass"
-  short_description: "Dart Sass including Sass syntax, compilation, mixins…"
-  default_prompt: "Use $dart-sass to help with my current task: Provides comprehensive guidance for Dart Sass including Sass syntax, compilation, mixins, functions, and best practices."

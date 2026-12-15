@@ -7,16 +7,17 @@ A curated collection of Agent Skills for frontend build tools, part of the
 Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
 Distributed as a Claude Code plugin via `.claude-plugin/plugin.json`.
 
-## Skills (6)
+## Skills (7)
 
 | Skill       | Tier | Description |
 |-------------|------|-------------|
-| `dart-sass` | Rich | Sass syntax, compilation, mixins, functions, modules, source maps |
-| `rspack`    | Rich | Rust-based bundler — config, loaders, plugins, optimization, webpack compat |
-| `vite`      | Rich | Dev server, HMR, config, plugins, SSR, backend integration |
-| `parcel`    | Thin | Zero-config bundler — assets, HMR, code splitting |
-| `rollup`    | Thin | Library bundler — config, plugins, tree shaking |
-| `webpack`   | Thin | Classic bundler — loaders, plugins, code splitting, optimization |
+| `build-dart-sass` | Rich | Sass syntax, compilation, mixins, functions, modules, source maps |
+| `build-hbuilderx-cli` | Thin | HBuilderX CLI for uni-app development and testing |
+| `build-rspack`    | Rich | Rust-based bundler — config, loaders, plugins, optimization, webpack compat |
+| `build-vite`      | Rich | Dev server, HMR, config, plugins, SSR, backend integration |
+| `build-parcel`    | Thin | Zero-config bundler — assets, HMR, code splitting |
+| `build-rollup`    | Thin | Library bundler — config, plugins, tree shaking |
+| `build-webpack`   | Thin | Classic bundler — loaders, plugins, code splitting, optimization |
 
 **Rich** skills use progressive disclosure (SKILL.md → api/, examples/, templates/).
 **Thin** skills embed everything in a compact SKILL.md.
